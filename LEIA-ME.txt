@@ -1,0 +1,18 @@
+Vivelle | Código organizado
+
+1. Extraia o ZIP por completo.
+2. Abra a pasta Vivelle no VS Code.
+3. Comece pelo ficheiro index.html. Para ver a página, abra-o no navegador.
+
+index.html                        Página inicial
+senior.html, kids.html, pets.html  Páginas dos serviços
+legal.html, privacidade.html      Páginas legais
+css/                              Estilos das páginas
+js/                               Carrossel, menu, formulários e WhatsApp
+assets/                           Imagens e logótipo
+
+Na página inicial, o estilo principal está em css/inicio.css.
+O menu e o carrossel estão em js/inicio.js.
+Os formulários da página inicial estão em js/orcamento.js e js/candidatura.js.
+
+Mantenha os ficheiros e subpastas juntos ao copiar ou mover o site.

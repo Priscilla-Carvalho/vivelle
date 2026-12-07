@@ -1,0 +1,198 @@
+.whatsapp-float {
+  animation: vivellePulse 2s infinite;
+  overflow: visible
+}
+
+.wa-dot {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 15px;
+  height: 15px;
+  background: #38df78;
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px #128c4a;
+  pointer-events: none
+}
+
+.wa-prompt {
+  position: fixed;
+  right: 18px;
+  bottom: 94px;
+  right: max(18px,env(safe-area-inset-right));
+  bottom: calc(94px + env(safe-area-inset-bottom,0px));
+  z-index: 1001;
+  width: min(270px,calc(100vw - 36px));
+  background: #fffaf0;
+  color: #142536;
+  border: 1px solid #d6a64d;
+  border-radius: 14px 14px 3px 14px;
+  box-shadow: 0 5px 24px #0003;
+  padding: 13px 35px 13px 15px;
+  font: 15px/1.45 Arial,sans-serif;
+  box-sizing: border-box
+}
+
+.wa-prompt a {
+  color: inherit;
+  text-decoration: none;
+  display: block
+}
+
+.wa-prompt small {
+  display: block;
+  color: #56705d;
+  font-size: 11px;
+  margin-bottom: 5px
+}
+
+.wa-prompt button {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  border: 0;
+  background: transparent;
+  color: #52606b;
+  font-size: 22px;
+  cursor: pointer;
+  padding: 0 5px
+}
+
+.wa-message {
+  display: block;
+  transition: opacity .25s
+}
+
+.wa-prompt[hidden] {
+  display: none
+}
+
+@keyframes vivellePulse {
+  0%,100% {
+    box-shadow: 0 5px 20px #0004,0 0 0 0 #25d36655
+  }
+  65% {
+    box-shadow: 0 5px 20px #0004,0 0 0 12px #25d36600
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .whatsapp-float {
+    animation: none
+  }
+  .wa-message {
+    transition: none
+  }
+}
+
+.wa-prompt {
+  width: min(205px,calc(100vw - 32px));
+  padding: 9px 29px 9px 11px;
+  font-size: 13px;
+  line-height: 1.35;
+  bottom: calc(88px + env(safe-area-inset-bottom,0px));
+  border-radius: 11px 11px 3px 11px
+}
+
+.wa-prompt small {
+  font-size: 10px;
+  margin-bottom: 3px
+}
+
+.wa-prompt button {
+  right: 4px;
+  top: 3px;
+  font-size: 19px
+}
+
+.wa-prompt[hidden] {
+  display: none!important
+}
+
+@media(max-width:480px) {
+  .wa-prompt {
+    width: min(180px,calc(100vw - 32px));
+    font-size: 12px
+  }
+}
+
+.wa-prompt.wa-cycle {
+  animation: waCycle40 40s step-end infinite;
+  visibility: hidden;
+  pointer-events: none
+}
+
+.wa-prompt.wa-cycle[hidden] {
+  display: none!important
+}
+
+.wa-cycle .wa-message {
+  display: none
+}
+
+.wa-cycle .wa-message:first-of-type {
+  display: block
+}
+
+.wa-cycle .wa-message {
+  animation: waText40 40s step-end infinite;
+  display: block!important;
+  position: absolute;
+  visibility: hidden
+}
+
+.wa-cycle .wa-message:nth-of-type(1) {
+  animation-delay: 0s
+}
+
+.wa-cycle .wa-message:nth-of-type(2) {
+  animation-delay: -30s
+}
+
+.wa-cycle .wa-message:nth-of-type(3) {
+  animation-delay: -20s
+}
+
+.wa-cycle .wa-message:nth-of-type(4) {
+  animation-delay: -10s
+}
+
+.wa-cycle .wa-message {
+  position: static;
+  height: 0;
+  overflow: hidden
+}
+
+.wa-cycle .wa-message {
+  animation-name: waText40
+}
+
+@keyframes waCycle40 {
+  0%,25%,50%,75% {
+    visibility: visible;
+    pointer-events: auto
+  }
+  12.5%,37.5%,62.5%,87.5%,100% {
+    visibility: hidden;
+    pointer-events: none
+  }
+}
+
+@keyframes waText40 {
+  0% {
+    visibility: visible;
+    height: auto
+  }
+  12.5%,100% {
+    visibility: hidden;
+    height: 0
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .wa-prompt.wa-cycle,.wa-cycle .wa-message {
+    animation-duration: 40s!important;
+    animation-iteration-count: infinite!important
+  }
+}

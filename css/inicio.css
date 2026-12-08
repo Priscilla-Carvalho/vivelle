@@ -519,9 +519,15 @@ summary {
 .footlinks {
   display: flex;
   justify-content: center;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 18px;
-  margin: 14px 0
+  column-gap: 26px;
+  row-gap: 8px;
+  margin: 14px auto
+}
+
+.footlinks a {
+  white-space: nowrap
 }
 
 .reveal {
@@ -577,5 +583,28 @@ summary {
   }
   section {
     scroll-margin-top: 100px
+  }
+}
+
+
+@media(max-width:760px) {
+  footer {
+    font-size: 13px;
+    padding-left: 8%;
+    padding-right: 8%;
+    padding-bottom: 105px
+  }
+
+  .footlinks {
+    column-gap: 22px;
+    row-gap: 8px;
+    max-width: 360px
+  }
+
+  .whatsapp-float {
+    width: 56px;
+    height: 56px;
+    right: 14px;
+    bottom: calc(14px + env(safe-area-inset-bottom,0px))
   }
 }

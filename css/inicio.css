@@ -612,3 +612,6 @@ summary {
     bottom: calc(14px + env(safe-area-inset-bottom,0px))
   }
 }
+#servicos .cards {
+  grid-template-columns: 1fr
+}

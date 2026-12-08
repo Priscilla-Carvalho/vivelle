@@ -7,7 +7,7 @@ nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
   nav.classList.remove('open');
   menu.setAttribute('aria-expanded', 'false')
 }));
-const pics = ['cuidados', 'senior', 'kids', 'pets'], alts = ['Cuidados a idosos, crianças e animais', 'Acompanhamento de uma idosa', 'Atividades com uma criança', 'Cuidados a um cão'];
+const pics = ['cuidados', 'senior', 'kids', 'pets', 'casa'], alts = ['Cuidados a idosos, crianças, animais e apoio doméstico', 'Acompanhamento de uma idosa', 'Atividades com uma criança', 'Cuidados a um cão', 'Apoio doméstico e cuidado do lar'];
 let current = 0, paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const buttons = [...document.querySelectorAll('[data-slide]')], photo = document.querySelector('.hero-photo img'), pause = document.querySelector('#pause');
 function slide(i) {
@@ -28,7 +28,7 @@ pause.onclick = () => {
   pause.textContent = paused?'Reproduzir':'Pausar'
 };
 setInterval(() => {
-  if(!paused&&!document.hidden)slide((current+1)%4)
+  if(!paused&&!document.hidden)slide((current+1)%5)
 }, 5500);
 if('IntersectionObserver' in window) {
   const obs = new IntersectionObserver(es => es.forEach(e => {
@@ -40,4 +40,4 @@ if('IntersectionObserver' in window) {
   document.querySelectorAll('section .service').forEach(e => obs.observe(e))
 }
 const requested = new URLSearchParams(location.search).get('area');
-if(['Senior', 'Kids', 'Pets'].includes(requested))choose(requested);
+if(['Senior', 'Kids', 'Pets', 'Casa — Apoio doméstico'].includes(requested))choose(requested);

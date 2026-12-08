@@ -615,3 +615,8 @@ summary {
 #servicos .cards {
   grid-template-columns: 1fr
 }
+@media(min-width:761px) {
+  #servicos .cards {
+    grid-template-columns: repeat(2,1fr)
+  }
+}

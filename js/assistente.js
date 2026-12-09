@@ -78,6 +78,7 @@
     const section = document.getElementById(id);
     if (!section) return home();
     toggle(false, false);
+    body.replaceChildren();
     window.location.hash = id;
     section.scrollIntoView({ block: "start" });
     const heading = section.querySelector("h2");

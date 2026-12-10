@@ -37,6 +37,15 @@
     <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon.png" />
     <link rel="stylesheet" href="css/inicio.css?v=7" />
     <link rel="stylesheet" href="css/whatsapp.css" />
+  
+    <style>
+      .price-cards{align-items:stretch}
+      .price-card{display:flex;flex-direction:column}
+      .price-card .price{font-size:1.1rem;margin:.5rem 0 1rem}
+      .price-card .price span{display:block;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;opacity:.75}
+      .price-card .price strong{font-size:2.2rem;line-height:1.1}
+      .price-card .btn{margin-top:auto;text-align:center}
+    </style>
   </head>
   <body>
     <header>
@@ -52,6 +61,7 @@
       </button>
       <nav id="menu">
         <a href="#servicos">Serviços</a>
+        <a href="#precos">Preços</a>
         <a href="#sobre">Sobre nós</a>
         <a href="#como">Como funciona</a>
         <a href="#contacto">Contactos</a>
@@ -66,9 +76,7 @@
             <div class="eyebrow">Cuidados &amp; Bem-Estar · Grande Porto</div>
             <h1>Cuidar é a nossa essência.</h1>
             <p>
-              Cuidados personalizados para idosos, crianças, animais de
-              estimação e apoio doméstico. Um apoio pensado para cada família,
-              no conforto do seu lar.
+              Cuidados personalizados para idosos, crianças, animais de estimação e apoio doméstico no Grande Porto. <strong>Serviços a partir de 7€/hora</strong>, com orçamento claro antes de começar.
             </p>
             <a class="btn" href="#contacto">Pedir orçamento</a>
             <a class="btn alt" href="#servicos">Conhecer serviços</a>
@@ -176,6 +184,49 @@
           </div>
         </div>
       </section>
+
+      <section id="precos">
+        <div class="wrap">
+          <div class="center">
+            <div class="eyebrow">Preços-base transparentes</div>
+            <h2>Quanto custa o apoio?</h2>
+            <p>O valor final é confirmado em orçamento, conforme zona, horário, duração e necessidades. Sem surpresas depois de combinarmos.</p>
+          </div>
+          <div class="cards price-cards">
+            <article class="service price-card">
+              <h3>Senior · Kids · Casa</h3>
+              <p class="price"><span>desde</span> <strong>7€/hora</strong></p>
+              <ul>
+                <li>Apoio regular ou pontual</li>
+                <li>Atendimento sujeito a avaliação e disponibilidade</li>
+                <li>Horários da noite, fins de semana e feriados com valor diferenciado</li>
+              </ul>
+              <a class="btn" href="#contacto">Pedir orçamento</a>
+            </article>
+            <article class="service price-card">
+              <h3>Pets</h3>
+              <p class="price"><span>desde</span> <strong>10€/visita</strong></p>
+              <ul>
+                <li>Passeios, alimentação e companhia</li>
+                <li>Visitas ao domicílio</li>
+                <li>Valor conforme duração, zona e número de animais</li>
+              </ul>
+              <a class="btn" href="#contacto">Pedir orçamento</a>
+            </article>
+            <article class="service price-card">
+              <h3>Como confirmamos</h3>
+              <ul>
+                <li>Conversamos sobre a necessidade e a zona</li>
+                <li>Confirmamos disponibilidade e perfil adequado</li>
+                <li>Recebe proposta com valor e condições antes do início</li>
+              </ul>
+              <a class="btn alt" href="#como">Ver como funciona</a>
+            </article>
+          </div>
+          <p class="center small">Atendimento no Grande Porto, mediante disponibilidade. Em caso de emergência médica, ligue 112.</p>
+        </div>
+      </section>
+
       <section class="dark" id="sobre">
         <div class="wrap center">
           <div class="eyebrow">A nossa essência</div>
@@ -366,8 +417,10 @@
           <details>
             <summary>Quanto custa o serviço?</summary>
             <p>
-              O orçamento é personalizado conforme duração, localização e
-              necessidades.
+              Senior, Kids e Casa têm preços-base desde 7€/hora e Pets desde
+              10€/visita. O orçamento final é personalizado conforme duração,
+              localização, horário e necessidades, e é confirmado antes do
+              início do serviço.
             </p>
           </details>
           <details>
@@ -398,12 +451,15 @@
               Kids, Pets ou Casa.
             </p>
             <p>
-              Procuramos pessoas responsáveis, dedicadas e com vontade de
-              contribuir para o bem-estar das famílias.
+              Procuramos pessoas responsáveis e dedicadas para colaboração
+              como prestadoras de serviços, conforme as necessidades das
+              famílias e os requisitos de cada função.
             </p>
             <p>
-              As candidaturas serão consideradas conforme as necessidades e os
-              requisitos de cada função.
+              A candidatura não garante trabalho imediato. Experiência,
+              referências, zona de residência, disponibilidade e capacidade
+              de emitir recibos verdes serão avaliados antes de qualquer
+              colaboração.
             </p>
           </div>
           <form id="candidatura">
